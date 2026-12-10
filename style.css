@@ -1,0 +1,190 @@
+
+/* ページ全体 */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+  background: #f4f6fb;
+  color: #263247;
+}
+
+/* ToDoリスト全体 */
+.app {
+  width: 100%;
+  max-width: 900px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 40px 50px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(30, 50, 80, 0.10);
+}
+
+/* タイトル */
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-icon {
+  width: 42px;
+  height: 42px;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+/* 入力フォーム */
+.todo-form {
+  margin: 30px 0;
+}
+
+.todo-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.form-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #cbd3e1;
+  border-radius: 8px;
+}
+
+.form-row button {
+  padding: 12px 28px;
+  font-size: 16px;
+  background: #344b70;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.form-row button:hover {
+  background: #243957;
+}
+
+/* 日付・時間の入力欄 */
+.date-row {
+  margin-top: 16px;
+}
+
+.date-row input,
+.date-row select {
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #cbd3e1;
+  border-radius: 8px;
+  background: white;
+  color: #263247;
+}
+
+/* ToDo一覧 */
+.section-heading {
+  margin-top: 30px;
+}
+
+.todo-list {
+  padding-left: 28px;
+}
+
+.todo-item {
+  margin: 16px 0;
+  font-size: 18px;
+}
+
+.todo-text {
+  display: inline-block;
+  vertical-align: middle;
+  max-width: 72%;
+  overflow-wrap: anywhere;
+}
+
+.completed .todo-text {
+  text-decoration: line-through;
+  color: #8993a3;
+}
+
+/* 日付と時間の表示 */
+.todo-details {
+  display: inline-flex;
+  gap: 10px;
+  margin-left: 10px;
+  color: #65748b;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.todo-date,
+.todo-time {
+  background: #edf1f7;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+/* 削除ボタン */
+.delete-button {
+  margin-left: 12px;
+  padding: 7px 14px;
+  background: #d96b7b;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #bd5062;
+}
+
+/* フッター */
+footer {
+  margin-top: 40px;
+  font-size: 13px;
+  color: #7b8798;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .app {
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .form-row {
+    flex-wrap: wrap;
+  }
+
+  .form-row input {
+    width: 100%;
+  }
+
+  .todo-details {
+    margin-top: 6px;
+  }
+}
+

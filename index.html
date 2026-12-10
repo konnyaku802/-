@@ -1,0 +1,73 @@
+
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToDo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <img class="app-icon" src="image/notebook.svg" alt="メモ帳">
+      <h1>ToDo</h1>
+    </header>
+
+    <form id="todo-form" class="todo-form">
+      <label for="todo-input">やること</label>
+      <div class="form-row">
+        <input id="todo-input" type="text" maxlength="100" required>
+        <button type="submit">追加</button>
+      </div>
+
+      <div class="date-row">
+        <label for="todo-date">日付（任意）</label>
+        <input id="todo-date" type="date">
+      </div>
+
+      <div class="date-row">
+        <label for="todo-time">時間（任意・1時間ごと）</label>
+        <select id="todo-time">
+          <option value="">時間を指定しない</option>
+          <option value="00:00">0:00</option>
+          <option value="01:00">1:00</option>
+          <option value="02:00">2:00</option>
+          <option value="03:00">3:00</option>
+          <option value="04:00">4:00</option>
+          <option value="05:00">5:00</option>
+          <option value="06:00">6:00</option>
+          <option value="07:00">7:00</option>
+          <option value="08:00">8:00</option>
+          <option value="09:00">9:00</option>
+          <option value="10:00">10:00</option>
+          <option value="11:00">11:00</option>
+          <option value="12:00">12:00</option>
+          <option value="13:00">13:00</option>
+          <option value="14:00">14:00</option>
+          <option value="15:00">15:00</option>
+          <option value="16:00">16:00</option>
+          <option value="17:00">17:00</option>
+          <option value="18:00">18:00</option>
+          <option value="19:00">19:00</option>
+          <option value="20:00">20:00</option>
+          <option value="21:00">21:00</option>
+          <option value="22:00">22:00</option>
+          <option value="23:00">23:00</option>
+        </select>
+      </div>
+    </form>
+
+    <section class="todo-section" aria-labelledby="todo-heading">
+      <div class="section-heading">
+        <h2 id="todo-heading">一覧</h2>
+      </div>
+      <ul id="todo-list" class="todo-list"></ul>
+      <p id="empty-message" class="empty-message">ToDoはありません。</p>
+    </section>
+
+    <footer>データはこのブラウザに保存されます。</footer>
+  </main>
+</body>
+</html>
